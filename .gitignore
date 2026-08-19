@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets. Keep this block first so it is never accidentally reordered away.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# Dependencies and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Editor and tooling
+.vscode/
+.idea/
+*.swp
+.claude/
+CLAUDE.md
+
+# Working files that should never ship
+scratch/
+TODO.md
+NOTES.md
+*.local.*
+
+# Vercel deploy state. Contains the project and org identifiers.
+.vercel/
