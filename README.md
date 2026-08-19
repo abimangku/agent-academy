@@ -1,10 +1,10 @@
 # Agent Academy
 
-A self-paced course on building AI agents. 23 modules in one HTML file, no build step, no
-dependencies, no network requests.
+A free, self-paced course on building AI agents. 26 modules in one HTML file, no build step, no
+framework.
 
-**[Open it](https://agent-academy-kohl.vercel.app)** or download `agent-academy.html` and
-double-click it. That is the whole install.
+**[Open it](https://abimangku.com/academy)** or download `agent-academy.html` and double-click
+it. That is the whole install.
 
 ## Why it exists
 
@@ -18,7 +18,7 @@ decide whether an agent survives contact with real use.
 
 ## What is in it
 
-**Six zones, 23 modules.**
+**Seven zones, 26 modules.**
 
 | Zone | Modules | Covers |
 |---|---|---|
@@ -28,12 +28,13 @@ decide whether an agent survives contact with real use.
 | Reliability and production | 4 | Reliability engineering, evaluation, safety and security, scale |
 | Build and ship | 5 | Lifecycle, tool design, production architecture, human oversight, observability |
 | Business and philosophy | 3 | Economics and pricing, business readiness, autonomy |
+| Working with coding agents | 3 | Running coding agents on real work |
 
 **Alongside the modules.** A journey map, a 12-week roadmap, a first-project guide, a
 production-readiness checklist, a framework finder, a cost calculator, a "should I build an
-agent" decision aid, a 174-term glossary, and a notes panel.
+agent" decision aid, a 194-term glossary, and a notes panel.
 
-Progress, completed modules, and notes save to `localStorage`. Nothing leaves the browser.
+Progress, completed modules, and notes save to `localStorage`. Nothing is sent anywhere.
 
 ## Run it
 
@@ -54,7 +55,7 @@ Then visit `http://localhost:8000`.
 ## What is inside
 
 ```
-agent-academy.html   The course. 1,417 lines, 365KB, everything in one file
+agent-academy.html   The course. 1,454 lines, 397KB, everything in one file
 index.html           An identical copy, so a static host serves it at the root
 vercel.json          Static deploy config. Clean URLs, nothing else
 ```
@@ -68,10 +69,13 @@ One file, and it stays one file. That is a constraint, not an accident: it remov
 question about setup, dependencies, and build tooling, and it means the course still opens in
 ten years.
 
-- **Zero dependencies.** No framework, no CDN, no font host, no analytics
-- **Zero network requests.** Verified: no `fetch`, no `XMLHttpRequest`, no external `src` or
-  `href`. Open the network tab and it stays empty
-- **Dark by default, light when your system asks**, with an explicit toggle that beats both
+- **No framework, no build step, no package manager.** The markup, styles, course content, and
+  logic are all in the one file
+- **Three webfonts load from Google Fonts.** Inter, Sora, and JetBrains Mono. Every one has a
+  real system fallback stack, so the file works offline with your own fonts. This is the only
+  external request the page makes
+- **No analytics, no tracking, no telemetry.** No `fetch`, no `XMLHttpRequest`, no
+  `sendBeacon`. Your progress and notes never leave the browser
 - **Every colour goes through a token.** No hard-coded colour inside a component rule
 - **Keyboard focus stays visible, and `prefers-reduced-motion` is respected**
 
@@ -82,9 +86,12 @@ ten years.
 - **Concepts and diagrams first, code second.** There are real code samples, but this is not a
   copy-paste starter kit. You will not finish it with a deployed agent.
 - **No exercises with automated feedback.** Progress tracking is self-reported.
+- **Light theme only.** There is no dark mode.
 - **English only.**
-- **The 174-term glossary is opinionated.** Where the field disagrees on a definition, one is
+- **The 194-term glossary is opinionated.** Where the field disagrees on a definition, one is
   chosen and the disagreement is not always noted.
+- **Google Fonts sees your IP** when the stylesheet loads, as it does on any site using it.
+  Deleting the three `<link>` tags in the `<head>` removes that and falls back to system fonts.
 
 ## Contributing
 
@@ -97,6 +104,9 @@ and splitting it would cost the property that makes it useful.
 ## Maintenance
 
 Content updates as the field moves. Expect a reply to issues within a week.
+
+The canonical home is [abimangku.com/academy](https://abimangku.com/academy). This repository is
+the source.
 
 ## License
 
